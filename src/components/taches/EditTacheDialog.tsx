@@ -103,7 +103,7 @@ export const EditTacheDialog = ({ tache, onUpdated }: Props) => {
             <div className="space-y-1">
               <label className="text-sm font-medium">Titre</label>
               <input
-                className="w-full rounded-md border border-slate-300 px-3 py-2 text-sm"
+                className="w-full rounded-md border border-slate-300 px-3 py-2 text-sm bg-white"
                 value={titre}
                 onChange={(e) => setTitre(e.target.value)}
                 required
@@ -113,7 +113,7 @@ export const EditTacheDialog = ({ tache, onUpdated }: Props) => {
             <div className="space-y-1">
               <label className="text-sm font-medium">Description</label>
               <textarea
-                className="w-full rounded-md border border-slate-300 px-3 py-2 text-sm"
+                className="w-full rounded-md border border-slate-300 px-3 py-2 text-sm bg-white"
                 value={description}
                 onChange={(e) => setDescription(e.target.value)}
                 required
@@ -128,7 +128,7 @@ export const EditTacheDialog = ({ tache, onUpdated }: Props) => {
                 </label>
                 <input
                   type="date"
-                  className="w-full rounded-md border border-slate-300 px-3 py-2 text-sm"
+                  className="w-full rounded-md border border-slate-300 px-3 py-2 text-sm bg-white"
                   value={dateEcheance}
                   onChange={(e) => setDateEcheance(e.target.value)}
                 />
@@ -137,7 +137,7 @@ export const EditTacheDialog = ({ tache, onUpdated }: Props) => {
               <div className="space-y-1">
                 <label className="text-sm font-medium">Priorité</label>
                 <input
-                  className="w-full rounded-md border border-slate-300 px-3 py-2 text-sm"
+                  className="w-full rounded-md border border-slate-300 px-3 py-2 text-sm bg-white"
                   placeholder="Ex : Haute / Moyenne / Basse"
                   value={priorite}
                   onChange={(e) => setPriorite(e.target.value)}

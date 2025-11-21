@@ -106,14 +106,14 @@ function App() {
 
             <button
               onClick={logout}
-              className="text-sm text-red-600 hover:underline"
+              className="text-sm text-red-600 hover:underline border border-red-500 bg-white"
             >
               Se déconnecter
             </button>
           </div>
         </header>
 
-        <main className="p-6">
+        <main className="w-full p-6">
           <Routes>
             <Route path="/" element={<TachesPage />} />
             <Route path="/categories" element={<CategoriesPage />} />

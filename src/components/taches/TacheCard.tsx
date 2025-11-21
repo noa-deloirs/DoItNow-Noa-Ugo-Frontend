@@ -44,7 +44,7 @@ export const TacheCard = ({ tache, onUpdated, onArchive }: Props) => {
           <button
             type="button"
             onClick={onArchive}
-            className="text-xs rounded-md border border-red-500 px-3 py-1 text-red-600 hover:bg-red-50"
+            className="text-xs rounded-md border border-red-500 px-3 py-1 text-red-600 hover:bg-red-50 bg-white "
           >
             Supprimer (archive)
           </button>

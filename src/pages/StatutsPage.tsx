@@ -86,7 +86,7 @@ export const StatutsPage = () => {
   };
 
   return (
-    <div className="space-y-4">
+    <div className="p-6 space-y-4">
       <div className="flex items-center justify-between gap-4">
         <h2 className="text-xl font-semibold text-slate-900">Statuts</h2>
 
@@ -102,7 +102,7 @@ export const StatutsPage = () => {
       {loading && <p>Chargement des statuts...</p>}
       {error && <p className="text-sm text-red-600">{error}</p>}
 
-      <div className="overflow-hidden rounded-lg border bg-white">
+      <div className="w-full overflow-hidden rounded-lg border bg-white">
         <table className="min-w-full text-sm">
           <thead className="bg-slate-50">
             <tr>

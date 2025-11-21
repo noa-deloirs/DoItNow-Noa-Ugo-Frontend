@@ -1,5 +1,3 @@
-// src/pages/TachesPage.tsx
-
 import { useEffect, useState } from "react";
 import { fetchTaches, deleteTache } from "../api/taches";
 import type { Tache } from "../types/tache";
@@ -21,7 +19,6 @@ export const TachesPage = () => {
     setError("");
 
     try {
-      // recherche côté backend
       const data = await fetchTaches(search || undefined);
       setTaches(data);
     } catch (err) {
@@ -32,16 +29,12 @@ export const TachesPage = () => {
     }
   };
 
-  // chargement initial
   useEffect(() => {
     loadTaches();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  // recherche en temps réel
   useEffect(() => {
     loadTaches();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [search]);
 
   const handleArchive = async (id: number) => {
@@ -59,7 +52,6 @@ export const TachesPage = () => {
     }
   };
 
-  // options de filtres à partir des tâches chargées
   const statutOptions = Array.from(
     new Set(taches.map((t) => t.statut).filter(Boolean))
   ) as string[];
@@ -68,7 +60,6 @@ export const TachesPage = () => {
     new Set(taches.map((t) => t.categorie).filter(Boolean))
   ) as string[];
 
-  // filtrage local par statut + catégorie
   const filteredTaches = taches.filter((t) => {
     const matchesStatut =
       !statutFilter || t.statut === statutFilter;
@@ -87,20 +78,18 @@ export const TachesPage = () => {
         </h2>
 
         <div className="flex items-center gap-2">
-          {/* Recherche en temps réel */}
           <input
             type="text"
             placeholder="Rechercher une tâche..."
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            className="rounded-md border border-slate-300 px-3 py-2 text-sm focus:ring-1 focus:ring-blue-500"
+            className="rounded-md border border-slate-300 px-3 py-2 text-sm focus:ring-1 focus:ring-blue-500 bg-white"
           />
 
           <NewTacheDialog onCreated={loadTaches} />
         </div>
       </div>
 
-      {/* Filtres statut / catégorie */}
       <div className="flex flex-wrap items-center gap-3">
         <select
           value={statutFilter}

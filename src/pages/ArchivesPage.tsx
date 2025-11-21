@@ -107,7 +107,7 @@ export const ArchivesPage = () => {
             placeholder="Rechercher dans les archives..."
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            className="rounded-md border border-slate-300 px-3 py-2 text-sm focus:ring-1 focus:ring-blue-500"
+            className="rounded-md border border-slate-300 px-3 py-2 text-sm focus:ring-1 focus:ring-blue-500 bg-white"
           />
         </form>
       </div>

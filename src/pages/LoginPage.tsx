@@ -23,7 +23,6 @@ export const LoginPage = () => {
         password,
       });
 
-      // ⚠️ On garde EXACTEMENT /login comme avant
       const response = await api.post("/login", {
         email: email.trim(),
         password,
@@ -31,7 +30,6 @@ export const LoginPage = () => {
 
       console.log("Réponse /login :", response.data);
 
-      // le backend doit renvoyer { token: "..." }
       login(response.data.token);
     } catch (err) {
       console.error("Erreur API /login :", err);

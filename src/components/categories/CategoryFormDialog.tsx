@@ -69,7 +69,7 @@ export const CategoryFormDialog: React.FC<CategoryFormDialogProps> = ({
             type="color"
             value={color}
             onChange={(e) => setColor(e.target.value)}
-            className="h-8 w-12 rounded border"
+            className="h-8 w-12 rounded border "
           />
           <span className="text-xs text-gray-500">{color}</span>
         </div>

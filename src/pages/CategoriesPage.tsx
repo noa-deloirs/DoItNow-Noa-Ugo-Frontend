@@ -90,7 +90,8 @@ export const CategoriesPage = () => {
   };
 
   return (
-    <div className="space-y-4">
+    <div className="p-6 space-y-4">
+
       <div className="flex items-center justify-between gap-4">
         <h2 className="text-xl font-semibold text-slate-900">
           Catégories
