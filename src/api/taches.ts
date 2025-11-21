@@ -1,3 +1,4 @@
+import type { Tache } from "../types/tache";
 import api from "./http";
 
 export type Tache = {
@@ -53,3 +54,12 @@ export async function updateTache(
 export async function deleteTache(id: number): Promise<void> {
   await api.delete(`/taches/${id}`);
 }
+
+export const fetchArchivedTaches = async (): Promise<Tache[]> => {
+  const res = await api.get("/taches/archive");
+  return res.data;
+};
+
+export const restoreTache = async (id: number): Promise<void> => {
+  await api.post(`/taches/archive/${id}/restore`);
+};

@@ -1,5 +1,3 @@
-// src/pages/LoginPage.tsx
-
 import { FormEvent, useState } from "react";
 import { api } from "../api/http";
 import { useAuth } from "../context/AuthContext";
@@ -25,11 +23,15 @@ export const LoginPage = () => {
         password,
       });
 
+      // ⚠️ On garde EXACTEMENT /login comme avant
       const response = await api.post("/login", {
         email: email.trim(),
         password,
       });
 
+      console.log("Réponse /login :", response.data);
+
+      // le backend doit renvoyer { token: "..." }
       login(response.data.token);
     } catch (err) {
       console.error("Erreur API /login :", err);
